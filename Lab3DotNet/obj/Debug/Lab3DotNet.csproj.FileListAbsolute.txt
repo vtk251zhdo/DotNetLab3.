@@ -1,0 +1,8 @@
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\bin\Debug\Lab3DotNet.exe.config
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\bin\Debug\Lab3DotNet.exe
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\bin\Debug\Lab3DotNet.pdb
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\obj\Debug\Lab3DotNet.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\obj\Debug\Lab3DotNet.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\obj\Debug\Lab3DotNet.exe
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\obj\Debug\Lab3DotNet.pdb
+C:\Users\Админ\source\repos\Lab3DotNet\Lab3DotNet\obj\Debug\Lab3DotNet.exe.config
